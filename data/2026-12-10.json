@@ -1,7 +1,38 @@
 {
  "date": "2026-12-10",
- "items": [],
+ "items": [
+  {
+   "id": "011-0004691235",
+   "title": "금메달 들고 “군대 안 갑니다” 외쳤던 이기혁…반려된 병역특례 서류...",
+   "media": "서울경제",
+   "url": "https://www.sedaily.com/article/20124882?ref=naver",
+   "link": "https://n.news.naver.com/mnews/article/011/0004691235?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-09T21:20+09:00"
+  },
+  {
+   "id": "009-0005775808",
+   "title": "금메달 들고 “군대 안 간다”던 이기혁…병역 특례 절차 돌입?",
+   "media": "매일경제",
+   "url": "https://www.mk.co.kr/article/12230385",
+   "link": "https://n.news.naver.com/mnews/article/009/0005775808?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-09T22:20+09:00"
+  },
+  {
+   "id": "005-0001890326",
+   "title": "대구시, 5500억 규모 복합형 돔구장 유치 ‘도전’",
+   "media": "국민일보",
+   "url": "https://www.kmib.co.kr/article/20261209502377",
+   "link": "https://n.news.naver.com/mnews/article/005/0001890326?sid=102",
+   "section": "지면",
+   "page": "18면",
+   "pub": "2026-12-10T01:20+09:00"
+  }
+ ],
  "from": "2026-12-09T07:00:00+09:00",
  "to": "2026-12-10T07:00:00+09:00",
- "updated": "12-09 14:27"
+ "updated": "12-10 04:20"
 }
