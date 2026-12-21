@@ -1,7 +1,38 @@
 {
  "date": "2026-12-22",
- "items": [],
+ "items": [
+  {
+   "id": "008-0005457998",
+   "title": "광화문 현판은 한자? 한글?…문체부, 국민 의견 듣는다",
+   "media": "머니투데이",
+   "url": "https://www.mt.co.kr/culture/2026/12/21/2026122109133726139",
+   "link": "https://n.news.naver.com/mnews/article/008/0005457998?sid=103",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-21T09:28+09:00"
+  },
+  {
+   "id": "011-0004694912",
+   "title": "대전시, 옛 충남도청사 무상사용한다",
+   "media": "서울경제",
+   "url": "https://www.sedaily.com/article/20129082?ref=naver",
+   "link": "https://n.news.naver.com/mnews/article/011/0004694912?sid=102",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-21T09:46+09:00"
+  },
+  {
+   "id": "018-0006428515",
+   "title": "대전시 \"옛 충남도청사, 내년부터 무상 사용\"",
+   "media": "이데일리",
+   "url": "https://www.edaily.co.kr/News/Read?newsId=01800726645680816&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "link": "https://n.news.naver.com/mnews/article/018/0006428515?sid=100",
+   "section": "온라인",
+   "page": "",
+   "pub": "2026-12-21T09:57+09:00"
+  }
+ ],
  "from": "2026-12-21T07:00:00+09:00",
  "to": "2026-12-22T07:00:00+09:00",
- "updated": "12-21 07:14"
+ "updated": "12-21 10:22"
 }
